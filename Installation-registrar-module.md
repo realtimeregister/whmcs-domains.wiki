@@ -1,3 +1,5 @@
+To install the Realtime Register WHMCS domains module, follow the instructions below;
+
 1. Download the ZIP file of the [latest release](https://github.com/realtimeregister/whmcs-domains/releases);
 2. Copy `modules/registrars/realtimeregister` to `<whmcs root directory>/modules/registrars/realtimeregister`;
 3. Go to System settings → Apps & integrations → Domain Registrars;
