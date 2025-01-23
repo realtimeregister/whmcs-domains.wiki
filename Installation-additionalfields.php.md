@@ -1,0 +1,5 @@
+Some TLD's require additional information for domain registrants. To this end, we included a modified `additionalfields.php` file, specifically customized for use with Realtime Register.
+
+1. To install the additional fields file, Please copy the `additionalfields.php` file to `<whmcs root directory>/resources/domains`
+2. additional domain fields are automatically generated from TLD-metadata. A language file is included for the additional fields in the `lang` directory. You can override these language strings to customize the field names and descriptions. See `https://developers.whmcs.com/languages/overrides/` for more information.
+3. When new TLD's are added, new language strings need to be added as well. To this end, a script is included:  `cron/update_additional_fields.php`. This script generates a new and up-to-date language file for the additional fields and can be run manually or via a scheduling mechanism.
