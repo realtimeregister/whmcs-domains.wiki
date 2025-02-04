@@ -6,10 +6,10 @@
   * [Additionalfields.php file installation](https://github.com/realtimeregister/whmcs-domains/wiki/Installation-additionalfields.php)
   * [API configuration](https://github.com/realtimeregister/whmcs-domains/wiki/API-configuration)
   * [Connect WHMCS to your Realtime Register account](https://github.com/realtimeregister/whmcs-domains/wiki/connect-whmcs-to-realtime-register)
-  * [Custom hooks (optional)](https://github.com/realtimeregister/whmcs-domains/wiki/connect-whmcs-to-realtime-register)
+  * [Custom hooks (optional)](https://github.com/realtimeregister/whmcs-domains/wiki/custom-hooks)
 
 * Registrar module configuration
-  * [Registrar module general settings](https://github.com/realtimeregister/whmcs-domains/wiki/default-privacy-protect)
+  * [Registrar module general settings](https://github.com/realtimeregister/whmcs-domains/wiki/module-general-settings)
   * [Registrar module registration profile](https://github.com/realtimeregister/whmcs-domains/wiki/module-registration-profile)
   * [Registry specific default Admin, Billing and Tech contacts](https://github.com/realtimeregister/whmcs-domains/wiki/default-abt-contacts)
   * [ADAC & Realtime register WHOIS settings](https://github.com/realtimeregister/whmcs-domains/wiki/adac-whois-settings)
