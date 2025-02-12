@@ -18,6 +18,6 @@ To configure the general settings in the Realtime Register registrar module conf
 |Debug errors|When enabled, module error logging will be logged in the module log section of WHMCS.|
 |Debug API requests|Here you can submit an email address on which you wish to receive debug information through email.|
 
-4. Once you've setup everything you need in the general settings section, you can continue with the registration profile settings [here.](https://github.com/realtimeregister/whmcs-domains/wiki/default-privacy-protect). If no additional module configuration is necessary, click 'save changes'.
+4. Once you've setup everything you need in the general settings section, you can continue with the registration profile settings [here.](https://github.com/realtimeregister/whmcs-domains/wiki/module-registration-profile) If no additional module configuration is necessary, click 'save changes'.
 
 ![image](https://github.com/user-attachments/assets/c11ee0d4-63e3-48fe-86d4-17bfef01456a)
