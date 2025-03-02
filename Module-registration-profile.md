@@ -17,4 +17,4 @@ To configure the registration profile settings in the Realtime Register registra
 
 4. Once you've setup everything you need in the registration profile section, you can continue with the ADAC and WHOIS lookup settings [here.](https://github.com/realtimeregister/whmcs-domains/wiki/adac-whois-settings) If no additional module configuration is necessary, click 'save changes'.
 
-![image](https://github.com/user-attachments/assets/c11ee0d4-63e3-48fe-86d4-17bfef01456a)
+![image](https://github.com/user-attachments/assets/c68d70f7-36a7-4a83-bfab-dc729ecde17a)
