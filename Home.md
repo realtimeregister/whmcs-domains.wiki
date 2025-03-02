@@ -12,7 +12,7 @@
   * [Registrar module general settings](https://github.com/realtimeregister/whmcs-domains/wiki/module-general-settings)
   * [Registrar module registration profile](https://github.com/realtimeregister/whmcs-domains/wiki/module-registration-profile)
   * [Registry specific default Admin, Billing and Tech contacts](https://github.com/realtimeregister/whmcs-domains/wiki/default-abt-contacts)
-  * [ADAC & Realtime register WHOIS settings](https://github.com/realtimeregister/whmcs-domains/wiki/adac-whois-settings)
+  * [ADAC settings](https://github.com/realtimeregister/whmcs-domains/wiki/adac-settings)
 
 * WHMCS settings
   * [Registrar TLD sync & pricing import](https://github.com/realtimeregister/whmcs-domains/wiki/import-prices)
