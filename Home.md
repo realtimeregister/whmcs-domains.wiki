@@ -15,11 +15,12 @@
   * [ADAC settings](https://github.com/realtimeregister/whmcs-domains/wiki/adac-settings)
 
 * WHMCS settings
+  * [Lookup provider](https://github.com/realtimeregister/whmcs-domains/wiki/lookup-provider)
   * [Registrar TLD sync & pricing import](https://github.com/realtimeregister/whmcs-domains/wiki/import-prices)
   * [Configure ID Protection](https://github.com/realtimeregister/whmcs-domains/wiki/configure-id-protection)
   * [Autorenew settings](https://github.com/realtimeregister/whmcs-domains/wiki/autorenew-settings)
-  * [Lookup provider](https://github.com/realtimeregister/whmcs-domains/wiki/lookup-provider)
   * [Domain sync settings](https://github.com/realtimeregister/whmcs-domains/wiki/domain-sync-settings)
+
 * Quick start guide
   * [Quickstart installation of the Registrar module](https://github.com/realtimeregister/whmcs-domains/wiki/quickstart-guide)
 ___
