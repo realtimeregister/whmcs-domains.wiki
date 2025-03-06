@@ -1,8 +1,10 @@
 To configure ADAC domain availability checks in the Realtime Register registrar module configuration in WHMCS, follow the instructions below;
 
-**!!Please note that if you wish to use the Realtime Register ISPROXY domain lookup, native WHMCS domain lookup, or 3rd party domain lookup as Lookup Provider, the below instructions must be skipped. Instructions to configure the lookup provider settings in WHMCS can be found [here.](https://github.com/realtimeregister/whmcs-domains/wiki/lookup-provider)!!**
+> [!IMPORTANT]
+> Please note that if you wish to use the Realtime Register ISPROXY domain lookup, native WHMCS domain lookup, or 3rd party domain lookup as Lookup Provider, the below instructions must be skipped. Instructions to configure the lookup provider settings in WHMCS can be found [here](https://github.com/realtimeregister/whmcs-domains/wiki/lookup-provider)!
 
-**!!Please note that if you wish to configure ADAC in WHMCS, ADAC needs to be activated in your Realtime Register account. For information on how to configure ADAC for first use, please check our [knowledge base](https://kb.realtimeregister.com/article/200-adac-overview)!!**
+> [!IMPORTANT]
+> Please note that if you wish to configure ADAC in WHMCS, ADAC needs to be activated in your Realtime Register account. For information on how to configure ADAC for first use, please check our [knowledge base](https://kb.realtimeregister.com/article/200-adac-overview)!
 
 1. Go to System settings → Apps & integrations → Domain Registrars;
 2. Find the Realtime Register module in the list and click Configure;
