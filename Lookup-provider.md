@@ -30,7 +30,8 @@ To configure Realtime Register as lookup provider for domain availability checks
 
 7. ADAC will now be used to conduct domain lookups and provide suggestions to your customers search input.
 
-**!!Please note that in order for search results and domain lookups to be successfully displayed, TLD's need to be active and have prices set in your price list. For instructions on importing prices using the registrar TLD sync functionality included in the Realtime Register WHMCS domains module, go [here.](https://github.com/realtimeregister/whmcs-domains/wiki/import-prices)!!**
+> [!IMPORTANT]
+> Please note that in order for search results and domain lookups to be successfully displayed, TLD's need to be active and have prices set in your price list. For instructions on importing prices using the registrar TLD sync functionality included in the Realtime Register WHMCS domains module, go [here](https://github.com/realtimeregister/whmcs-domains/wiki/registrar-tld-sync-&-pricing-import)!
 
 ## ISproxy
 
@@ -48,7 +49,8 @@ To configure Realtime Register as lookup provider for domain availability checks
 
 4. ISproxy domain lookups will now be used to conduct domain lookups and provide suggestions to your customers search input.
 
-**!!Please note that in order for search results and domain lookups to be successfully displayed, TLD's need to be active and have prices set in your price list. For instructions on importing prices using the registrar TLD sync functionality included in the Realtime Register WHMCS domains module, go [here.](https://github.com/realtimeregister/whmcs-domains/wiki/import-prices)!!**
+> [!IMPORTANT]
+> Please note that in order for search results and domain lookups to be successfully displayed, TLD's need to be active and have prices set in your price list. For instructions on importing prices using the registrar TLD sync functionality included in the Realtime Register WHMCS domains module, go [here](https://github.com/realtimeregister/whmcs-domains/wiki/registrar-tld-sync-&-pricing-import)!
 
 ## WHMCS namespinning & WHMCS default WHOIS lookups
 
