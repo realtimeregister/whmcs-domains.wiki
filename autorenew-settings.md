@@ -12,5 +12,16 @@ To configure domain auto renewal settings in WHMCS, follow the instructions belo
 > [!WARNING]
 > The WHMCS domain sync ignores domains with autorenew enabled in your Realtime Register account. For more information on the Domain Sync Settings, go [here](https://github.com/realtimeregister/whmcs-domains/wiki/domain-sync-settings).
 
-1. For instructions on configuring domain autorenewal settings in WHMCS, Go [here](https://docs.whmcs.com/domains/renewals-and-transfers/domain-renewals/);
-2. To configure the next due date for domains you need to configure the WHMCS domain sync functionality, for instructions go [here.](https://github.com/realtimeregister/whmcs-domains/wiki/domain-sync-settings)
+1. Go to Go to System settings → General settings → Domains and and configure the WHMCS domain auto renewal settings, for instructions on the different options, see the table below;
+
+![image](https://github.com/user-attachments/assets/1020a123-4fe7-4365-967e-71aeabdf2e51)
+
+
+| Setting        | Instructions |
+| :--------------: | ------- |
+| Auto renew on payment |  When checked, domains will automatically renew if set to a supported registrar when they are paid for   |
+| Auto Renew Requires Product |  When checked, free domains only auto renew when a corresponding active product/service for the same domain is setup |
+| Default Auto Renewal Setting | This can be changed per domain, but when checked this option sets the default of whether invoices should auto generate for expiring domains   |
+
+2. For more instructions on configuring domain autorenewal settings in WHMCS, Go [here](https://docs.whmcs.com/domains/renewals-and-transfers/domain-renewals/);
+3. To configure the next due date for domains you need to configure the WHMCS domain sync functionality, for instructions go [here.](https://github.com/realtimeregister/whmcs-domains/wiki/domain-sync-settings)
