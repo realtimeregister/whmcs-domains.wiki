@@ -4,7 +4,7 @@ To configure domain auto renewal settings in WHMCS, follow the instructions belo
 > WHMCS auto renewal settings and the autorenew setting in your Realtime Register account are two entirely different settings.
 
 > [!IMPORTANT]
-> The WHMCS auto renewal setting automatically automatically generates an invoice for the renewal of a domain before it expires. Upon payment of the invoice, WHMCS sends a renewal command to our API and the invoiced domain is renewed.
+> The WHMCS auto renewal setting automatically generates an invoice for the renewal of a domain before it expires. Upon payment of the invoice, WHMCS sends a renewal command to our API and the invoiced domain is renewed.
 
 > [!IMPORTANT]
 > If set to true, the autorenew setting in your Realtime Register account renews domains automatically once a domain reaches the renewal window displayed in the Realtime Register portal.
