@@ -1,6 +1,6 @@
 # Wiki Navigation
 
-### Module instalation & configuration
+### Module installation & configuration
 * Registrar module installation
   * [Registrar module installation](https://github.com/realtimeregister/whmcs-domains/wiki/registrar-module-installation)
   * [Additionalfields.php file installation](https://github.com/realtimeregister/whmcs-domains/wiki/additionalfields-file-installation)
@@ -54,5 +54,5 @@ ___
 
 
 * Realtime Register account settings
-  * [Default Pirvacy Protect](https://github.com/realtimeregister/whmcs-domains/wiki/default-privacy-protect)
+  * [Default Privacy Protect](https://github.com/realtimeregister/whmcs-domains/wiki/default-privacy-protect)
   * [Branding](https://github.com/realtimeregister/whmcs-domains/wiki/branding)
