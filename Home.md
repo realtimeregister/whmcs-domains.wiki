@@ -23,8 +23,9 @@
   * [Configure ID Protection](https://github.com/realtimeregister/whmcs-domains/wiki/configure-id-protection)
 
 
-* Quick start guide
+* Quick start & upgrade guide
   * [Quickstart installation of the Registrar module](https://github.com/realtimeregister/whmcs-domains/wiki/quickstart-installation-of-the-registrar-module)
+  * [Upgrade from Registrar module version 1.4.13 and below](https://github.com/realtimeregister/whmcs-domains/wiki/upgrade-from-registrar-module-version-1.4.13-and-below)
 ___
 ### Module features
 
@@ -45,6 +46,7 @@ ___
 
 * Client area module features
   * [Configure autorenew setting](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-configure-autorenew-setting)
+  * [Configure nameservers](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-configure-nameservers)
   * [Set transfer lock](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-set-transfer-lock)
   * [Enable ID protection](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-enable-id-protection)
   * [Update contact information](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-update-contact-information)
