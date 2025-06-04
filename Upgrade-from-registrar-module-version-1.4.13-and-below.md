@@ -1,7 +1,10 @@
-Upgrading from our old registrar module to the new one? Follow the upgrade path below for a smooth transition;
+> [!IMPORTANT]
+> **Deploy to your test environment before performing the upgrade in production!**
 
 > [!IMPORTANT]
 > If your system does not run on PHP 8/WHMCS 8 or higher, upgrading to our new module is not possible.
+
+Upgrading from our old registrar module to the new one? Follow the upgrade path below for a smooth transition:
 
 1. Deactivate Realtime Register tools by navigating to System settings → Products & services → Addon modules and clicking deactivate
 ![image](https://github.com/user-attachments/assets/55ac35ba-e18f-4d37-987e-1616ce21f6fa)
