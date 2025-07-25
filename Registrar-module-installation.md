@@ -3,8 +3,8 @@ To install the Realtime Register WHMCS domains module, follow the instructions b
 > [!IMPORTANT]
 > PHP 8 >, WHMCS 8 > & Realtime Register API key required for using the registrar module.
 
-1. Download the ZIP file of the [latest release](https://github.com/realtimeregister/whmcs-domains/releases);
-2. run `composer install` (only necessary if you downloaded the source edition)
+1. Download the ZIP file of the [latest release](https://github.com/realtimeregister/whmcs-domains/releases) (whmcs-domains-rtr-v2.x.y.zip)
+2. Run `composer install` (only necessary if you downloaded the source code)
 3. Copy `modules/registrars/realtimeregister` to `<whmcs root directory>/modules/registrars/realtimeregister`;
 4. Install the additionalfields.php file, [for instructions go here](https://github.com/realtimeregister/whmcs-domains/wiki/additionalfields-file-installation);
 5. Go to System settings → Apps & integrations → Domain Registrars;
