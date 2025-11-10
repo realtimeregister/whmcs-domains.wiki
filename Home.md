@@ -21,6 +21,7 @@
   * [Domain sync settings](https://github.com/realtimeregister/whmcs-domains/wiki/domain-sync-settings)
   * [Premium Domains](https://github.com/realtimeregister/whmcs-domains/wiki/premium-domains)
   * [Configure ID Protection](https://github.com/realtimeregister/whmcs-domains/wiki/configure-id-protection)
+  * [DNS management](https://github.com/realtimeregister/whmcs-domains/wiki/DNS-Management)
 
 
 * Quick start & upgrade guide
