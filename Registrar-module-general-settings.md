@@ -13,6 +13,7 @@ To configure the general settings in the Realtime Register registrar module conf
 |Transfer lock| When enabled, a transfer lock is set by default for all new domains added to WHMCS through the Realtime Register registrar module.|
 |Keep nameservers for transfers|When enabled, during transfers nameservers are kept as is for all domain transfers requested in WHMCS through the Realtime Register registrar module.|
 |Required additional fields|When enabled additional fields provided through the additionalfields.php file are shown to customers during domain creates/transfers. When disabled, all the TLD's that require additional fields have to be provided admin side after an order has been placed by a client/customer.|
+|DNSSec|When enabled, DNSSEC support is activated for extensions that support DNSSEC. For more information about DNSSEC support per TLD, check our [TLD-metadata.](https://dm.realtimeregister.com/app/support/metadata#tab-dnssec)|
 |Test mode|When enabled, WHMCS connects to our OTE environment instead of production.|
 |Ignore SSL errors|When encountering issues with SSL errors in WHMCS, this option can be activated to ignore the errors.|
 |Debug errors|When enabled, module error logging will be logged in the module log section of WHMCS.|
