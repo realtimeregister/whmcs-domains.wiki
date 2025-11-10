@@ -21,4 +21,5 @@ To configure the general settings in the Realtime Register registrar module conf
 
 4. Once you've setup everything you need in the general settings section, you can continue with the registration profile settings [here.](https://github.com/realtimeregister/whmcs-domains/wiki/registrar-module-registration-profile) If no additional module configuration is necessary, click 'save changes'.
 
-![image](https://github.com/user-attachments/assets/c11ee0d4-63e3-48fe-86d4-17bfef01456a)
+![image](https://github.com/user-attachments/assets/756c52f7-6f4d-411a-9dc8-2907e6d12bda)
+
