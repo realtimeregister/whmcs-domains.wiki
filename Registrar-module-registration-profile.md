@@ -7,7 +7,7 @@ To configure the registration profile settings in the Realtime Register registra
 2. Find the Realtime Register module in the list and click Configure;
 3. Configure the default admin, billing & tech contacts;
 
-![image](https://github.com/user-attachments/assets/a3071151-2b01-49ab-8d45-134f944d08aa)
+![image](https://github.com/user-attachments/assets/62fa69c5-e56a-4752-95b9-1d87296f25cc)
 
 | Setting        | Instructions |
 | :--------------: | ------- |
@@ -15,7 +15,9 @@ To configure the registration profile settings in the Realtime Register registra
 | Registration profile billing handle |  Provide the default billing contact to be used for domains registered/transferred through the Realtime Register registrar module here. For an overview of  all active contacts in your Realtime Register account that can be set as default billing contact, login to our portal [here.](https://dm.realtimeregister.com/app/contacts)   |
 |Registration profile tech handle| Provide the default tech contact to be used for domains registered/transferred through the Realtime Register registrar module here. For an overview of  all active contacts in your Realtime Register account that can be set as default tech contact, login to our portal [here.](https://dm.realtimeregister.com/app/contacts)   |
 |Registry specific default Admin, Billing and Tech contacts|Multiple registries have special requirements for admin, billing & tech contacts. To facilitate these requirements, you can set unique admin, billing & tech contacts for the registries that have special requirements for these contacts. For more information on which registries have special requirements and how to setup these contacts, go to the default admin/billing/tech contacts wiki page [here](https://github.com/realtimeregister/whmcs-domains/wiki/registry-specific-default-admin-billing-&-tech-contacts)|
+|DNS Support|Enables the support of DNS management in WHMCS through your Realtime Register account. Select **none** to disable DNS management. Select **BASIC** to enable DNS management through our Basic DNS services. Select **PREMIUM** for DNS management through our Premium DNS seervicces. For more information on Basic vs. Premium DNS, check our website [here.](https://realtimeregister.com/what-we-offer/add-products/premiumdns/)|
+
 
 4. Once you've setup everything you need in the registration profile section, you can continue with the ADAC settings [here.](https://github.com/realtimeregister/whmcs-domains/wiki/adac-settings) If no additional module configuration is necessary, click 'save changes'.
 
-![image](https://github.com/user-attachments/assets/c11ee0d4-63e3-48fe-86d4-17bfef01456a)
+![image](https://github.com/user-attachments/assets/756c52f7-6f4d-411a-9dc8-2907e6d12bda)
