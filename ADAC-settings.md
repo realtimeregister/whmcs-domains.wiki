@@ -21,4 +21,4 @@ To configure ADAC domain availability checks in the Realtime Register registrar 
 
 4. Click save changes to save the ADAC settings in the Realtime Register WHMCS module configuration. To complete configuring ADAC IN WHMCS, make sure Realtime Register is set as lookup provider. Instructions on how to set Realtime Register as lookup provider in WHMCS can be found [here.](https://github.com/realtimeregister/whmcs-domains/wiki/lookup-provider)
 
-![image](https://github.com/user-attachments/assets/e95b8228-9bf8-4f41-ba5a-b4c4092b4d95)
+![image](https://github.com/user-attachments/assets/df2d5dd8-f537-41f7-93ae-e4b9d3d82d22)
