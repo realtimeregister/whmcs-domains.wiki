@@ -6,6 +6,7 @@ To configure the registration profile settings in the Realtime Register registra
 1. Go to System settings → Apps & integrations → Domain Registrars;
 2. Find the Realtime Register module in the list and click Configure;
 3. Configure the default admin, billing & tech contacts;
+4. Select the preferred DNS support settings;
 
 ![image](https://github.com/user-attachments/assets/62fa69c5-e56a-4752-95b9-1d87296f25cc)
 
@@ -18,6 +19,6 @@ To configure the registration profile settings in the Realtime Register registra
 |DNS Support|Enables the support of DNS management in WHMCS through your Realtime Register account. Select **none** to disable DNS management. Select **BASIC** to enable DNS management through our Basic DNS services. Select **PREMIUM** for DNS management through our Premium DNS services. For more information on Basic vs. Premium DNS, check our website [here.](https://realtimeregister.com/what-we-offer/add-products/premiumdns/) For more in-depth information on configuring DNS management in our WHMCS module, go [here](https://github.com/realtimeregister/whmcs-domains/wiki/DNS-Management)|
 
 
-4. Once you've setup everything you need in the registration profile section, you can continue with the ADAC settings [here.](https://github.com/realtimeregister/whmcs-domains/wiki/adac-settings) If no additional module configuration is necessary, click 'save changes'.
+5. Once you've setup everything you need in the registration profile & DNS service support settings, you can continue with the ADAC settings [here.](https://github.com/realtimeregister/whmcs-domains/wiki/adac-settings) If no additional module configuration is necessary, click 'save changes'.
 
 ![image](https://github.com/user-attachments/assets/756c52f7-6f4d-411a-9dc8-2907e6d12bda)
