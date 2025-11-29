@@ -10,7 +10,7 @@
 
 * Registrar module configuration
   * [Registrar module general settings](https://github.com/realtimeregister/whmcs-domains/wiki/registrar-module-general-settings)
-  * [Registrar module registration profile](https://github.com/realtimeregister/whmcs-domains/wiki/Registrar-module-registration-profile-&-DNS-support-settings)
+  * [Registrar module registration profile & DNS support ssettings](https://github.com/realtimeregister/whmcs-domains/wiki/Registrar-module-registration-profile-&-DNS-support-settings)
   * [Registry specific default Admin, Billing and Tech contacts](https://github.com/realtimeregister/whmcs-domains/wiki/registry-specific-default-admin-billing-&-tech-contacts)
   * [ADAC settings](https://github.com/realtimeregister/whmcs-domains/wiki/adac-settings)
 
