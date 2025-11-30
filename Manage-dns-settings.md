@@ -1,0 +1,1 @@
+To manage DNS settings for domains registered through the Realtime Register WHMCS domains module, follow the instruction below.
