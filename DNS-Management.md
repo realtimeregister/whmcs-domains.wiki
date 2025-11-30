@@ -1,8 +1,33 @@
-To use our new DNS management functionality in WHMCS, you will need to go through a couple of simple steps:
+To enable DNS management for your customers through the Realtime Register WHMCS registrar module, follow the instructions below;
 
-First of all, you need to use our template, in order to make the experience for your users as smooth as possible, there are a few of
-ways to do this:
-* If your own template is based on `twenty-one`, switch to our template as a base, for this, copy our template from `realtimeregister/templates/realtimeregister` to your WHMCS template directory and change your parent template in your `theme.json` the lines:
+> [!IMPORTANT]
+> Make sure you have the preferred DNS support setting configured correctly in the registrar module configuration before diving into the below instructions. For information on selecting the preferred DNS support settings (Basic or Premium DNS), go [here.](https://github.com/realtimeregister/whmcs-domains/wiki/Registrar-module-registration-profile-&-DNS-support-settings) 
+
+> [!NOTE]
+> - Please note that only one service at a time can be used, Premium and Basic DNS services cannot be used simultaneously in our WHMCS module as WHMCS by default only offers support for one type of DNS service.
+> - Our module supports one zone per domain.
+
+
+[Template requirements](#template-requirements)
+
+[Basic DNS settings](#basic-dns-settings)
+
+[Premium DNS settings](#premium-dns-settings)
+
+### Template requirements
+
+
+For a smooth experience in DNS management through our WHMCS module, it is required to use our order template. There are multiple options to do so.
+
+- **Option 1:** Use our included template. Go to System settings → General settings, select the Realtime Register template option, and click save changes:
+
+![image](https://github.com/user-attachments/assets/85bb4320-9df1-4abc-bc66-6923cf90d966)
+
+> [!CAUTION]
+> Options 2 & 3 require customizing your own template. This requires extensive knowledge and experience with WHMCS template structure and is only advised if you know what you're doing. For more information about customizing order form templates in WHMCS, go to the WHMCS developer documentation [here](https://docs.whmcs.com/8-13/customization/custom-order-form-templates/).
+
+- **Option 2:** If your (custom) template is based on the `twenty-one` template, switch to our template as base by copying our template from the `realtimeregister/templates/realtimeregister` directory to your WHMCS template directory. Then, in `theme.json` in your parent template, change the line parent as instructed below:
+
   ```
    parent: twenty-one
   ```
@@ -10,28 +35,44 @@ ways to do this:
   ```
   parent: realtimeregister
   ```
-* If you use a basic `twenty-one`, please switch to our template:
-<img width="951" height="229" alt="image" src="https://github.com/user-attachments/assets/775db737-4bf7-4269-8d84-266e864adfe0" />
 
-* If your template doesn't extend `twenty-one`, you can use our template as inspiration (`clientareadomaindns.tpl`, `dns/item-row.tpl` and `overview.js`)
+- **Option 3:** If your custom template does not extend the `twenty-one` template, you can use our template as inspiration to incorporate into your own template. (`clientareadomaindns.tpl` located [here](https://github.com/search?q=repo%3Arealtimeregister%2Fwhmcs-domains%20clientareadomaindns.tpl&type=code), `dns/item-row.tpl` located [here](https://github.com/search?q=repo%3Arealtimeregister%2Fwhmcs-domains%20dns%2Fitem-row.tpl&type=code) and `overview.js` located [here](https://github.com/search?q=repo%3Arealtimeregister%2Fwhmcs-domains%20overview.js&type=code)).
 
-Second step is deciding which functionalities you wish to offer to your clients, there are two options:
+### Basic DNS settings
 
-Go to System settings → Apps & integrations → Domain Registrars
-
-Here you can set the type of support,
-<img width="1271" height="185" alt="499843348-083f886b-bc07-4101-99d3-55fda4c43473" src="https://github.com/user-attachments/assets/ca6c6811-5149-4567-b460-7c286f4a7c16" />
-1) None (this is the default, this disables the DNS mangement)
-2) [Premium DNS](https://realtimeregister.com/what-we-offer/add-products/premiumdns/). 
-3) Basic DNS
-
-If you choose for option 2, you can set the price for the dns support at:
-Go to System settings → Apps & integrations → Domain pricing
-<img width="1062" height="259" alt="Screenshot 2025-11-10 at 15 09 07" src="https://github.com/user-attachments/assets/0217564e-5fdc-4f71-b527-8073374ad790" />
-
-You can set per TLD if you wish to enable DNS management. At the right, underneath Domain Addons you can set the price for this option.
-<img width="346" height="163" alt="Screenshot 2025-11-10 at 15 11 28" src="https://github.com/user-attachments/assets/c9a96995-a701-4fe1-8df5-700c485b4aab" />
-
+> [!IMPORTANT]
+> Basic DNS services are free to use and are to be offered to your customers. As we offer this service for free to our resellers, **we oblige our resellers to offer it for free to their customers as well** without exceptions.
 
 > [!NOTE]
 > Our module will create at most _one zone_ per domain if used. 
+
+1. Select the Basic DNS service in the registrar module settings. For information on selecting the preferred DNS support settings, go [here](https://github.com/realtimeregister/whmcs-domains/wiki/Registrar-module-registration-profile-&-DNS-support-settings);
+2. Go to System settings → Products and services → Domain Pricing and select the TLDs for which you wish to offer DNS management to your customers and save your changes;
+
+![image](https://github.com/user-attachments/assets/a882c8ed-080e-453a-a933-e56c1ce3a21e)
+![image](https://github.com/user-attachments/assets/33365795-0da7-4fcc-81e6-34510ed007f3)
+
+3. Since Basic DNS is strictly to be offered for free, no additional configuration is required or allowed **prices may not be set for our Basic DNS services**. Your customers can now use Realtime Register Basic DNS services through the client area. For information on how to manage DNS in the client area, go [here.](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-dns-settings)
+
+
+### Premium DNS settings
+
+> [!CAUTION]
+> Premium DNS services offered by Realtime Register are based on a high-quality and top-of-the-line DNS provider. Pricing needs to be configured to ensure payment is captured by resellers offering Premium DNS services to their customers using our WHMCS module.
+
+> [!NOTE]
+> Our module will create at most _one zone_ per domain if used. 
+
+
+1. Select the Premium DNS service in the registrar module settings. For information on selecting the preferred DNS support settings, go [here](https://github.com/realtimeregister/whmcs-domains/wiki/Registrar-module-registration-profile-&-DNS-support-settings);
+2. Go to System settings → Products and services → Domain Pricing and select the TLDs for which you wish to offer DNS management to your customers and save your changes;
+
+![image](https://github.com/user-attachments/assets/a882c8ed-080e-453a-a933-e56c1ce3a21e)
+![image](https://github.com/user-attachments/assets/33365795-0da7-4fcc-81e6-34510ed007f3)
+
+
+3. Configure pricing for the Premium DNS services. Once you've set prices, save your price changes;
+
+![image](https://github.com/user-attachments/assets/3b8d47ed-3353-4cb5-93ca-2dce85f2a14c)
+
+4. Your customers can now use Realtime Register Premium DNS services through the client area. For information on how to manage DNS in the client area, go [here.](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-dns-settings)
