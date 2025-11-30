@@ -24,14 +24,13 @@
   * [DNS management](https://github.com/realtimeregister/whmcs-domains/wiki/DNS-Management)
 
 
-* Quick start & upgrade guide
-  * [Quickstart installation of the Registrar module](https://github.com/realtimeregister/whmcs-domains/wiki/quickstart-installation-of-the-registrar-module)
+* Upgrade guide
   * [Upgrade from Registrar module version 1.4.13 and below](https://github.com/realtimeregister/whmcs-domains/wiki/upgrade-from-registrar-module-version-1.4.13-and-below)
 ___
 ### Module features
 
 * Admin area module features
-  * [Module dashboard Widgets](https://github.com/realtimeregister/whmcs-domains/wiki/module-dashboard-widgets)
+  * [Module dashboard Widgets](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-admin-module-dashboard-widgets)
   * [Create/transfer/renew domains](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-admin-domain-actions)
   * [Create/transfer/renew domains with billables](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-admin-domain-actions-with-billables)
   * [Delete domains](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-admin-delete-domains)
@@ -54,6 +53,7 @@ ___
   * [Get EPP code](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-get-epp-code)
   * [Manage child hosts](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-child-hosts)
   * [Manage DNSSEC](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-dnssec)
+  * [Mange DNS settings](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-dns-settings)
 
 
 * Realtime Register account settings
