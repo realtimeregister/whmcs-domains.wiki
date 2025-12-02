@@ -17,7 +17,7 @@ To enable DNS management for your customers through the Realtime Register WHMCS 
 ### Template requirements
 
 
-For a smooth experience in DNS management through our WHMCS module, it is required to use our order template. There are multiple options to do so.
+For a smooth experience in DNS management through our WHMCS module, it is required to use our template. There are multiple options to do so.
 
 - **Option 1:** Use our included template. Go to System settings → General settings, select the Realtime Register template option, and click save changes:
 
@@ -36,7 +36,7 @@ For a smooth experience in DNS management through our WHMCS module, it is requir
   parent: realtimeregister
   ```
 
-- **Option 3:** If your custom template does not extend the `twenty-one` template, you can use our template as inspiration to incorporate into your own template. (`clientareadomaindns.tpl` located [here](https://github.com/search?q=repo%3Arealtimeregister%2Fwhmcs-domains%20clientareadomaindns.tpl&type=code), `dns/item-row.tpl` located [here](https://github.com/search?q=repo%3Arealtimeregister%2Fwhmcs-domains%20dns%2Fitem-row.tpl&type=code) and `overview.js` located [here](https://github.com/search?q=repo%3Arealtimeregister%2Fwhmcs-domains%20overview.js&type=code)).
+- **Option 3:** If your custom template does not extend the `twenty-one` template, you can use our template as inspiration to incorporate into your own template. (`clientareadomaindns.tpl` located [here](https://github.com/realtimeregister/whmcs-domains/blob/master/templates/realtimeregister/clientareadomaindns.tpl), `dns/item-row.tpl` located [here](https://github.com/realtimeregister/whmcs-domains/blob/master/templates/realtimeregister/dns/item-row.tpl) and `overview.js` located [here](https://github.com/realtimeregister/whmcs-domains/blob/master/templates/realtimeregister/js/overview.js)).
 
 ### Basic DNS settings
 
@@ -58,7 +58,7 @@ For a smooth experience in DNS management through our WHMCS module, it is requir
 ### Premium DNS settings
 
 > [!CAUTION]
-> Premium DNS services offered by Realtime Register are based on a high-quality and top-of-the-line DNS provider. Pricing needs to be configured to ensure payment is captured by resellers offering Premium DNS services to their customers using our WHMCS module.
+> Premium DNS services offered by Realtime Register are based on a high-quality and top-of-the-line DNS provider. Pricing may be configured to ensure payment is captured by resellers offering Premium DNS services to their customers using our WHMCS module if they opt to charge their customers for Premium DNS services.
 
 > [!NOTE]
 > Our module will create at most _one zone_ per domain if used. 
