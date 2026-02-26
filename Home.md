@@ -53,7 +53,7 @@ ___
   * [Get EPP code](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-get-epp-code)
   * [Manage child hosts](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-child-hosts)
   * [Manage DNSSEC](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-dnssec)
-  * [Mange DNS settings](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-dns-settings)
+  * [Manage DNS settings](https://github.com/realtimeregister/whmcs-domains/wiki/whmcs-client-manage-dns-settings)
 
 
 * Realtime Register account settings
