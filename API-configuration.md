@@ -16,7 +16,7 @@ ___
 > [!IMPORTANT]
 > API keys can only be created by an administrator user. Once an API key is created, password-based authentication to connect to the API is no longer possible.
 
-1. [Log in to the portal and go to Account details > Users](https://dm.realtimeregister.com/app/users?active=true), then select the user you need to create an API key for.
+1. [Log in to the portal and go to Account details → Users](https://dm.realtimeregister.com/app/users?active=true), then select the user you need to create an API key for.
 2. Click **API keys**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d9de8fe2-998e-471f-862b-23fd2a15a1f3" />
@@ -42,7 +42,7 @@ ___
 > [!IMPORTANT]
 > Once an API key is created, password-based authentication to connect to the API is no longer possible.
 
-1. [Log in to the portal and go to User settings dropdown menu > Profile > API keys](https://dm.realtimeregister.com/app/profile/keys?page=1).
+1. [Log in to the portal and go to User settings dropdown menu → Profile → API keys](https://dm.realtimeregister.com/app/profile/keys?page=1).
 
 <img alt="image" src="https://github.com/user-attachments/assets/9f156823-f7dd-4dc6-8c97-a7778416b716" />
 
