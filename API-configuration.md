@@ -1,33 +1,59 @@
-To create an API key to connect WHMCS to your Realtime Register account, follow the instruction below;
-___
-### Create API key to connect WHMCS to your Realtime Register account
+To create an API key to connect WHMCS to your Realtime Register account, follow the instructions below;
 
-[Login to the portal and go to Account details > Users](https://dm.realtimeregister.com/app/users?active=true)
+## Navigation
 
 > [!IMPORTANT]
-> API keys can only be created by an administrator user. !!Once an API key is created, password based authentication to connect to the API is no longer possible!
+> Regular and Go Orange accounts have different locations for creating API keys in the Realtime Register portal.
 
-1. Select the user you wish to create a/multiple API key(s) for. Once selected click 'API keys'
+- [Create API key for regular Realtime Register accounts](#regular-account)
+- [Create API key for Go Orange Realtime Register accounts](#go-orange-account)
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5d9deb5404286364bc902f5c/images/5e70eb8804286364bc96d172/file-MWLRiFrg9a.png)
+___
+<a id="regular-account"></a>
 
-2. On the next page, you'll find an overview of the already active API-keys for the selected user. If none are created, the overview will be empty.
+### Create API key to connect WHMCS to your Realtime Register account
+
+> [!IMPORTANT]
+> API keys can only be created by an administrator user. Once an API key is created, password-based authentication to connect to the API is no longer possible.
+
+1. [Log in to the portal and go to Account details > Users](https://dm.realtimeregister.com/app/users?active=true), then select the user you need to create an API key for.
+2. Click **API keys**.
+
+<img alt="image" src="https://github.com/user-attachments/assets/d9de8fe2-998e-471f-862b-23fd2a15a1f3" />
+
+3. Provide a **Description** for the API key in the **Description** field.
+4. Select access parameters for the API key (**API**, **IsProxy**, or both).
+5. Click **Create API key**.
+6. Authenticate the API key creation using your user password.
+7. Store the created API key in a safe place (password manager or equivalent).
 
 > [!CAUTION]
-> You only can obtain the API-key when creating it, if an API-key is lost, a new one will have to be created.
+> You can only view the API key when creating it. If an API key is lost, a new API key will have to be created.
 
-**![](https://s3.amazonaws.com/helpscout.net/docs/assets/5d9deb5404286364bc902f5c/images/5e70ebd004286364bc96d179/file-8alTzjKAFq.png)**
+8. Click **Close** to close the API key creation window.
+9. The API key is now ready for use to connect to the Realtime Register API through WHMCS. To connect WHMCS to your Realtime Register account, follow the instructions [here](https://github.com/realtimeregister/whmcs-domains/wiki/connect-whmcs-to-your-realtime-register-account).
 
-3. To create a new API-key, submit a description, and determine if API or ISproxy access is necessary for the new API-key you're creating. Selecting access for both is an option as well and then hit 'Create API-key'.
+---
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5d9deb5404286364bc902f5c/images/5e70ec5504286364bc96d17f/file-HEfDLm9oRq.png)
+<a id="go-orange-account"></a>
 
-4. The API-key will appear on your screen. Make sure you save the API-key, once the pop up containing the API-key is closed you will not be able to retreive the API key once the it has been created.
+### Create API key to connect WHMCS to your Go Orange Realtime Register account
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5d9deb5404286364bc902f5c/images/5e70ec9a04286364bc96d18c/file-SYxkdkRxZa.png)
+> [!IMPORTANT]
+> Once an API key is created, password-based authentication to connect to the API is no longer possible.
 
-5. The newly created API-key now appears in the list of API-keys for the user you've created it for.
+1. [Log in to the portal and go to User settings dropdown menu > Profile > API keys](https://dm.realtimeregister.com/app/profile/keys?page=1).
 
-![](https://s3.amazonaws.com/helpscout.net/docs/assets/5d9deb5404286364bc902f5c/images/5e70ecfb04286364bc96d196/file-0LiNk9OKrB.png)
+<img alt="image" src="https://github.com/user-attachments/assets/9f156823-f7dd-4dc6-8c97-a7778416b716" />
 
-6. You've now succesfully created an API key to connect WHMCS to your Realtime Register account. To connect WHMCS to your Realtime Register account, follow the instructions [here](https://github.com/realtimeregister/whmcs-domains/wiki/connect-whmcs-to-your-realtime-register-account).
+2. Provide a **Description** for the API key in the **Description** field.
+3. Select access parameters for the API key (**API**, **IsProxy**, or both).
+4. Click **Create API key**.
+5. Authenticate the API key creation using your user password.
+6. Store the created API key in a safe place (password manager or equivalent).
+
+> [!CAUTION]
+> You can only view the API key when creating it. If an API key is lost, a new API key will have to be created.
+
+7. Click **Close** to close the API key creation window.
+8. The API key is now ready for use to connect to the Realtime Register API through WHMCS. To connect WHMCS to your Realtime Register account, follow the instructions [here](https://github.com/realtimeregister/whmcs-domains/wiki/connect-whmcs-to-your-realtime-register-account).
