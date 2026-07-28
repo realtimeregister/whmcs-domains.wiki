@@ -8,6 +8,6 @@ php src/Cron/generate_active_categories.php > ../../../resources/domains/categor
 
 Afterward, you’ll see the TLDs you use in the overview as indicated below:
 
-![active-tld-categories.png](images/active-tld-categories.png)
+<img width="543" height="280" alt="active-tld-categories" src="https://github.com/user-attachments/assets/16825509-5ea7-4a55-8b8d-30a991be61f9" />
 
 You can add it as a cronjob in your vm. We suggest running this cronjob every 24 hours.
