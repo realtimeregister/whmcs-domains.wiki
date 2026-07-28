@@ -59,3 +59,4 @@ ___
 * Realtime Register account settings
   * [Default Privacy Protect](https://github.com/realtimeregister/whmcs-domains/wiki/default-privacy-protect)
   * [Branding](https://github.com/realtimeregister/whmcs-domains/wiki/branding)
+  * [Overview of currently used TLDs](https://github.com/realtimeregister/whmcs-domains/wiki/Overview-of-used-TLDs)
